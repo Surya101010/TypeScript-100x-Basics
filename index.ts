@@ -1,2 +1,3 @@
-let x: number =1;
-console.log(x);
+function a(name: string){
+    return console.log("hello"+ name);
+}
